@@ -1,0 +1,4 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Mar 26 00:19:48 CST 2026
+abb03cf93e75a9c6e7e60f6632aa9c3323cdae8d@default-local-snapshot-http\://192.168.2.95\:8081/nexus/content/groups/public/.lastUpdated=1774455588138
+http\://192.168.2.95\:8081/nexus/content/groups/public/.error=Could not transfer artifact mysql\:mysql-connector-java\:pom\:8.0.33 from/to local-snapshot (http\://192.168.2.95\:8081/nexus/content/groups/public/)\: Connect to 192.168.2.95\:8081 [/192.168.2.95] failed\: Connect timed out
